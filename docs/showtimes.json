@@ -1,6 +1,6 @@
 {
   "source": "https://gofilm.uk/towns/st-neots",
-  "updated": "2026-11-29T00:41+00:00",
+  "updated": "2026-11-29T16:20+00:00",
   "days": {
     "2026-11-08": [
       {
@@ -2019,27 +2019,25 @@
     ],
     "2026-11-29": [
       {
-        "title": "CBeebies Panto 2026: Treasure Island",
+        "title": "Ebenezer",
         "times": [
           {
-            "time": "10:00"
-          }
-        ]
-      },
-      {
-        "title": "Elf",
-        "times": [
+            "time": "10:40"
+          },
           {
-            "time": "10:00"
+            "time": "13:30"
+          },
+          {
+            "time": "16:15"
+          },
+          {
+            "time": "20:40"
           }
         ]
       },
       {
         "title": "Hexed",
         "times": [
-          {
-            "time": "10:00"
-          },
           {
             "time": "11:20"
           },
@@ -2061,23 +2059,6 @@
           },
           {
             "time": "19:20"
-          }
-        ]
-      },
-      {
-        "title": "Ebenezer",
-        "times": [
-          {
-            "time": "10:40"
-          },
-          {
-            "time": "13:30"
-          },
-          {
-            "time": "16:15"
-          },
-          {
-            "time": "20:40"
           }
         ]
       },
@@ -2539,6 +2520,70 @@
         "times": [
           {
             "time": "20:30"
+          }
+        ]
+      }
+    ],
+    "2026-12-05": [
+      {
+        "title": "Home Alone",
+        "times": [
+          {
+            "time": "10:00"
+          }
+        ]
+      },
+      {
+        "title": "Elf",
+        "times": [
+          {
+            "time": "11:25"
+          }
+        ]
+      },
+      {
+        "title": "The Cat in the Hat",
+        "times": [
+          {
+            "time": "12:00"
+          },
+          {
+            "time": "14:50"
+          },
+          {
+            "time": "17:40"
+          }
+        ]
+      },
+      {
+        "title": "The Polar Express",
+        "times": [
+          {
+            "time": "13:50"
+          }
+        ]
+      },
+      {
+        "title": "How the Grinch Stole Christmas",
+        "times": [
+          {
+            "time": "16:20"
+          }
+        ]
+      },
+      {
+        "title": "Samson and Delilah",
+        "times": [
+          {
+            "time": "17:00"
+          }
+        ]
+      },
+      {
+        "title": "André Rieu's Christmas Concert: Let it Snow",
+        "times": [
+          {
+            "time": "19:00"
           }
         ]
       }
