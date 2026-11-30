@@ -1,57 +1,7 @@
 {
   "source": "https://gofilm.uk/towns/st-neots",
-  "updated": "2026-11-29T16:20+00:00",
+  "updated": "2026-11-30T01:24+00:00",
   "days": {
-    "2026-11-08": [
-      {
-        "title": "Heated Rivalry: Season 01 - Epi 05 & 06",
-        "times": [
-          {
-            "time": "19:00"
-          }
-        ]
-      },
-      {
-        "title": "George Michael: The Faith Tour",
-        "times": [
-          {
-            "time": "19:30"
-          }
-        ]
-      },
-      {
-        "title": "Ghosts: The Possession of Button House",
-        "times": [
-          {
-            "time": "19:45"
-          }
-        ]
-      },
-      {
-        "title": "Godzilla Minus Zero",
-        "times": [
-          {
-            "time": "19:50"
-          }
-        ]
-      },
-      {
-        "title": "Wild Horse Nine",
-        "times": [
-          {
-            "time": "20:00"
-          }
-        ]
-      },
-      {
-        "title": "Wicker",
-        "times": [
-          {
-            "time": "20:15"
-          }
-        ]
-      }
-    ],
     "2026-11-09": [
       {
         "title": "Ghosts: The Possession of Button House",
