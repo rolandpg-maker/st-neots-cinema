@@ -1,57 +1,7 @@
 {
   "source": "https://gofilm.uk/towns/st-neots",
-  "updated": "2026-12-06T16:26+00:00",
+  "updated": "2026-12-07T01:15+00:00",
   "days": {
-    "2026-11-15": [
-      {
-        "title": "George Michael: The Faith Tour",
-        "times": [
-          {
-            "time": "19:20"
-          }
-        ]
-      },
-      {
-        "title": "Prima Facie",
-        "times": [
-          {
-            "time": "19:30"
-          }
-        ]
-      },
-      {
-        "title": "I Play Rocky",
-        "times": [
-          {
-            "time": "19:40"
-          }
-        ]
-      },
-      {
-        "title": "Ghosts: The Possession of Button House",
-        "times": [
-          {
-            "time": "19:45"
-          }
-        ]
-      },
-      {
-        "title": "Ebenezer",
-        "times": [
-          {
-            "time": "19:50"
-          }
-        ]
-      },
-      {
-        "title": "Wild Horse Nine",
-        "times": [
-          {
-            "time": "20:15"
-          }
-        ]
-      }
-    ],
     "2026-11-16": [
       {
         "title": "George Michael: The Faith Tour",
