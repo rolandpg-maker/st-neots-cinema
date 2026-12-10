@@ -19,28 +19,30 @@ DAY_RE = re.compile(r'(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunda
 TIME_RE = re.compile(r'^([01]\d|2[0-3]):[0-5]\d(?:\s+.*)?$')
 
 
+
 def scrape():
-session = requests.Session()
+    session = requests.Session()
+    retries = Retry(
+        total=3,
+        connect=3,
+        backoff_factor=2,
+        status_forcelist=[429, 500, 502, 503, 504],
+    )
 
-retries = Retry(
-    total=3,
-    connect=3,
-    backoff_factor=2,
-    status_forcelist=[429, 500, 502, 503, 504],
-)
+    session.mount(
+        "https://",
+        HTTPAdapter(max_retries=retries)
+    )
 
-session.mount(
-    "https://",
-    HTTPAdapter(max_retries=retries)
-)
+    response = session.get(
+        URL,
+        timeout=(15, 30),
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; personal-cinema-listings/1.0)"
+        }
+    )
+    response.raise_for_status()
 
-response = session.get(
-    URL,
-    timeout=(15, 30),
-    headers={
-        "User-Agent": "Mozilla/5.0 (compatible; personal-cinema-listings/1.0)"
-    }
-)    response.raise_for_status()
     soup = BeautifulSoup(response.text, 'html.parser')
     now = datetime.now(TZ)
     listings = {}
