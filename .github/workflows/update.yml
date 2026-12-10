@@ -32,7 +32,8 @@ jobs:
           git add docs/showtimes.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh cinema listings'
-            git push
+            git pull --rebase origin main
+git push origin main
           fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
