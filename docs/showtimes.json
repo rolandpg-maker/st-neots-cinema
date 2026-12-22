@@ -1,6 +1,6 @@
 {
   "source": "https://gofilm.uk/towns/st-neots",
-  "updated": "2026-12-22T14:58+00:00",
+  "updated": "2026-12-22T20:50+00:00",
   "days": {
     "2026-12-01": [
       {
@@ -1966,24 +1966,6 @@
         "title": "Avengers: Doomsday",
         "times": [
           {
-            "time": "14:10"
-          },
-          {
-            "time": "15:10"
-          },
-          {
-            "time": "15:40"
-          },
-          {
-            "time": "16:20"
-          },
-          {
-            "time": "18:00"
-          },
-          {
-            "time": "19:00"
-          },
-          {
             "time": "19:30"
           },
           {
@@ -1992,22 +1974,8 @@
         ]
       },
       {
-        "title": "Ebenezer",
-        "times": [
-          {
-            "time": "15:50"
-          }
-        ]
-      },
-      {
         "title": "Dune: Part Three",
         "times": [
-          {
-            "time": "16:30"
-          },
-          {
-            "time": "18:40"
-          },
           {
             "time": "20:00"
           }
