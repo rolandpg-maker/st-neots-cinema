@@ -1,6 +1,6 @@
 {
   "source": "https://gofilm.uk/towns/st-neots",
-  "updated": "2026-12-27T14:31+00:00",
+  "updated": "2026-12-27T19:43+00:00",
   "days": {
     "2026-12-06": [
       {
@@ -1625,69 +1625,16 @@
     ],
     "2026-12-27": [
       {
-        "title": "Ebenezer",
+        "title": "The Hunger Games: Sunrise On The Reaping",
         "times": [
           {
-            "time": "10:20"
-          }
-        ]
-      },
-      {
-        "title": "Jumanji: Open World",
-        "times": [
-          {
-            "time": "11:10"
-          },
-          {
-            "time": "12:30"
-          },
-          {
-            "time": "14:00"
-          },
-          {
-            "time": "15:20"
-          },
-          {
-            "time": "16:50"
-          },
-          {
-            "time": "19:40"
-          }
-        ]
-      },
-      {
-        "title": "The Angry Birds Movie 3",
-        "times": [
-          {
-            "time": "11:10"
-          },
-          {
-            "time": "13:40"
-          },
-          {
-            "time": "16:10"
+            "time": "18:40"
           }
         ]
       },
       {
         "title": "Avengers: Doomsday",
         "times": [
-          {
-            "time": "11:20"
-          },
-          {
-            "time": "12:30"
-          },
-          {
-            "time": "15:10"
-          },
-          {
-            "time": "16:20",
-            "note": "Subtitled"
-          },
-          {
-            "time": "18:10"
-          },
           {
             "time": "19:10"
           },
@@ -1697,24 +1644,18 @@
         ]
       },
       {
-        "title": "Dune: Part Three",
+        "title": "Jumanji: Open World",
         "times": [
           {
-            "time": "13:00"
-          },
-          {
-            "time": "16:30"
-          },
-          {
-            "time": "20:00"
+            "time": "19:40"
           }
         ]
       },
       {
-        "title": "The Hunger Games: Sunrise On The Reaping",
+        "title": "Dune: Part Three",
         "times": [
           {
-            "time": "18:40"
+            "time": "20:00"
           }
         ]
       }
