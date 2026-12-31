@@ -1,57 +1,7 @@
 {
   "source": "https://gofilm.uk/towns/st-neots",
-  "updated": "2026-12-30T21:19+00:00",
+  "updated": "2026-12-31T15:16+00:00",
   "days": {
-    "2026-12-09": [
-      {
-        "title": "Dune: Part One Reissue",
-        "times": [
-          {
-            "time": "19:00"
-          }
-        ]
-      },
-      {
-        "title": "How the Grinch Stole Christmas",
-        "times": [
-          {
-            "time": "19:15"
-          }
-        ]
-      },
-      {
-        "title": "The Hunger Games: Sunrise On The Reaping",
-        "times": [
-          {
-            "time": "19:50"
-          }
-        ]
-      },
-      {
-        "title": "Ebenezer",
-        "times": [
-          {
-            "time": "20:00"
-          }
-        ]
-      },
-      {
-        "title": "Violent Night 2",
-        "times": [
-          {
-            "time": "20:10"
-          }
-        ]
-      },
-      {
-        "title": "Focker-In-Law",
-        "times": [
-          {
-            "time": "20:20"
-          }
-        ]
-      }
-    ],
     "2026-12-10": [
       {
         "title": "Hexed",
@@ -1625,14 +1575,16 @@
     ],
     "2026-12-31": [
       {
-        "title": "Jumanji: Open World",
+        "title": "Ebenezer",
         "times": [
           {
-            "time": "08:15"
-          },
-          {
-            "time": "09:40"
-          },
+            "time": "10:20"
+          }
+        ]
+      },
+      {
+        "title": "Jumanji: Open World",
+        "times": [
           {
             "time": "11:10"
           },
@@ -1654,19 +1606,8 @@
         ]
       },
       {
-        "title": "The Cat in the Hat",
-        "times": [
-          {
-            "time": "08:30"
-          }
-        ]
-      },
-      {
         "title": "The Angry Birds Movie 3",
         "times": [
-          {
-            "time": "08:40"
-          },
           {
             "time": "11:10"
           },
@@ -1675,22 +1616,6 @@
           },
           {
             "time": "16:10"
-          }
-        ]
-      },
-      {
-        "title": "Hexed",
-        "times": [
-          {
-            "time": "09:50"
-          }
-        ]
-      },
-      {
-        "title": "Ebenezer",
-        "times": [
-          {
-            "time": "10:20"
           }
         ]
       },
@@ -2265,6 +2190,84 @@
       },
       {
         "title": "Ink",
+        "times": [
+          {
+            "time": "19:30"
+          }
+        ]
+      }
+    ],
+    "2027-01-06": [
+      {
+        "title": "Werwulf",
+        "times": [
+          {
+            "time": "12:40"
+          },
+          {
+            "time": "14:20"
+          },
+          {
+            "time": "17:10"
+          },
+          {
+            "time": "20:00"
+          }
+        ]
+      },
+      {
+        "title": "Avengers: Doomsday",
+        "times": [
+          {
+            "time": "12:50"
+          },
+          {
+            "time": "15:00"
+          },
+          {
+            "time": "16:20"
+          },
+          {
+            "time": "18:30"
+          },
+          {
+            "time": "19:50"
+          }
+        ]
+      },
+      {
+        "title": "Jumanji: Open World",
+        "times": [
+          {
+            "time": "13:10"
+          },
+          {
+            "time": "15:30"
+          },
+          {
+            "time": "16:50"
+          },
+          {
+            "time": "19:40"
+          }
+        ]
+      },
+      {
+        "title": "Dune: Part Three",
+        "times": [
+          {
+            "time": "13:20"
+          },
+          {
+            "time": "16:00"
+          },
+          {
+            "time": "19:00"
+          }
+        ]
+      },
+      {
+        "title": "The Debut",
         "times": [
           {
             "time": "19:30"
